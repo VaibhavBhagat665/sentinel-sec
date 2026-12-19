@@ -255,6 +255,6 @@ Released under the [MIT License](LICENSE).
 
 **If Sentinel saved you from shipping a vulnerability, drop a ⭐ on the repo.**
 
-Made with ❤️ by a mad man
+Made with ❤️ by [Vaibhav Bhagat](https://github.com/VaibhavBhagat665)
 
 </div>

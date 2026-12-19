@@ -33,7 +33,7 @@ setup(
             "sentinel=autosec.cli:main",
         ],
     },
-    author="Project Sentinel Team",
+    author="Vaibhav Bhagat",
     author_email="sentinel@example.com",
     description="🛡️ Autonomous Security Agent that finds AND fixes vulnerabilities in your code.",
     long_description=long_description,
