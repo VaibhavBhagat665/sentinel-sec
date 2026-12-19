@@ -15,6 +15,8 @@ Sentinel finds the vulnerability, writes the fix, and **proves it works** before
 ![Llama 3](https://img.shields.io/badge/Llama_3-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![Semgrep](https://img.shields.io/badge/Semgrep-1B2C4B?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![Downloads](https://img.shields.io/pypi/dm/sentinel-sec?style=for-the-badge&logo=pypi&logoColor=white)
+![Total Downloads](https://static.pepy.tech/badge/sentinel-sec?style=for-the-badge)
 
 [**Quick Start**](#-quick-start) · [**How It Works**](#-how-it-works) · [**Languages**](#-supported-languages) · [**Commands**](#-cli-commands) · [**Contribute**](#-contributing)
 
