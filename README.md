@@ -37,12 +37,32 @@ sentinel fix app.py -m "SQL injection in the login query"
 
 ## How it works
 
+Sentinel follows a **plan → patch → verify → reflect** loop until the code passes security checks or reaches the retry limit.
+
+### The Fix-and-Verify Loop
+
+<div align="center">
+
+![Sentinel Workflow](https://raw.githubusercontent.com/VaibhavBhagat665/sentinel-sec/main/demo.svg)
+
+</div>
+
+The animation above shows a real example:
+
+1. **Your Code**: Contains a SQL injection vulnerability using f-strings
+2. **Attempt 1**: LLM tries to fix it but uses `%s` formatting (still vulnerable)
+3. **Bandit Catches It**: Reports "B608 - Possible SQL injection via string formatting"
+4. **Attempt 2**: Sentinel self-corrects using Bandit's feedback
+5. **Success**: Now uses parameterized queries `(name,)` - Bandit finds no issues ✅
+
+### The Four-Stage Process
+
 1. **Plan.** The model reads your file and describes the weakness and how to fix it.
 2. **Patch.** A second prompt writes code from that plan.
-3. **Check.** Bandit scans Python patches.
-4. **Reflect.** If Bandit finds something, its feedback goes back to step 2, for up to five attempts.
+3. **Check.** Bandit (Python) or Semgrep (other languages) scans the patch.
+4. **Reflect.** If the tool finds something, its feedback goes back to step 2, for up to 5 attempts.
 
-A clean scan means Bandit found nothing. It does not prove the code is secure, or that it still does what you need.
+A clean scan means the security tool found nothing. It does not prove the code is secure, or that it still does what you need.
 
 ## Language support
 
