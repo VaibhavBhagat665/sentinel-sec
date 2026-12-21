@@ -39,7 +39,23 @@ sentinel fix app.py -m "SQL injection in the login query"
 
 Sentinel follows a **plan → patch → verify → reflect** loop until the code passes security checks or reaches the retry limit.
 
-### The Fix-and-Verify Loop
+### Architecture Overview
+
+<div align="center">
+
+![Sentinel Architecture](https://raw.githubusercontent.com/VaibhavBhagat665/sentinel-sec/main/architecture.svg)
+
+</div>
+
+The diagram shows the complete autonomous pipeline:
+
+- **🧭 Planner**: LLM analyzes vulnerable code using RAG + CVE database
+- **✍️ Coder**: Generates security patches in multiple languages
+- **🔍 Verifier**: Runs SAST tools (Bandit/Semgrep) to validate the fix
+- **🪞 Reflector**: On failure, analyzes SAST output and feeds back to Coder
+- **🔄 Loop**: Retries up to 5 times until patch passes or limit reached
+
+### Live Demo: Fix-and-Verify in Action
 
 <div align="center">
 
