@@ -10,7 +10,7 @@ runs Bandit over it, retrying until the findings clear or it has had five attemp
 [![PyPI](https://img.shields.io/pypi/v/sentinel-sec?color=14213d)](https://pypi.org/project/sentinel-sec/)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-14213d)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-14213d)](https://github.com/VaibhavBhagat665/sentinel-sec/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/pypi/dm/sentinel-sec?color=14213d)](https://pypi.org/project/sentinel-sec/)
+[![Downloads](https://static.pepy.tech/badge/sentinel-sec)](https://pepy.tech/project/sentinel-sec)
 
 <img src="https://raw.githubusercontent.com/VaibhavBhagat665/sentinel-sec/main/demo.svg" alt="Sentinel retries a SQL injection fix until verification passes" width="800" />
 
