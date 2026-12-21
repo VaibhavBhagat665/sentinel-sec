@@ -12,7 +12,6 @@ runs Bandit over it, retrying until the findings clear or it has had five attemp
 [![MIT licence](https://img.shields.io/badge/licence-MIT-14213d)](https://github.com/VaibhavBhagat665/sentinel-sec/blob/main/LICENSE)
 [![Downloads](https://static.pepy.tech/badge/sentinel-sec)](https://pepy.tech/project/sentinel-sec)
 
-<img src="https://raw.githubusercontent.com/VaibhavBhagat665/sentinel-sec/main/demo.svg" alt="Sentinel retries a SQL injection fix until verification passes" width="800" />
 
 </div>
 
